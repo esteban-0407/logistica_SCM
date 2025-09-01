@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+/* Header */
+header {
+  background: rgba(0,0,0,0.8);
+  padding: 5px 2px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #ffcc00;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+/* Hero estilo mosaico */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 250px 250px;
+  gap: 10px;
+  margin-top: 80px;
+  padding: 10px;
+}
+.hero-img {
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+}
+.img1 { background-image: url('assets/contenedores-1.jpg'); }
+.img2 { background-image: url('assets/logistica_2.jpg'); }
+.img3 { background-image: url('assets/scm.png'); }
+.img4 { background-image: url('assets/cadena_logistica.jpg'); }
+
+.hero-text {
+  grid-column: span 2;
+  text-align: center;
+  padding: 40px 20px;
+}
+.hero-text h2 {
+  font-size: 3rem;
+  font-weight: 900;
+}
+.hero-text span {
+  color: #ffcc00;
+}
+.hero-text p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* Secciones */
+.content {
+  padding: 80px 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+.split {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.split.reverse {
+  flex-direction: row-reverse;
+}
+.split .text {
+  flex: 1;
+}
+.split .text h2 {
+  color: #ffcc00;
+  font-size: 2rem;
+}
+.split .text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+.split .image img {
+  max-width: 450px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+/* Referencias */
+.refs {
+  list-style: none;
+  padding: 0;
+}
+.refs li {
+  margin-bottom: 8px;
+  padding-left: 20px;
+  position: relative;
+}
+.refs li::before {
+  content: "✔️";
+  
+  position: absolute;
+  left: 0;
+}
+
+/* Footer */
+footer {
+  background: #000;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
